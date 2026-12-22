@@ -1,0 +1,14 @@
+{
+  "name": "recruitment-evidence-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Traceable skill evidence and interview follow-up questions for human review.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
